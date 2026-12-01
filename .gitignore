@@ -1,0 +1,33 @@
+# Angular / Node.js
+node_modules/
+dist/
+.angular/
+coverage/
+
+#Spring Boot / Java
+target/
+*.class
+*.jar
+
+# IDEs
+.vscode/
+
+# Logs
+*.log
+
+# Configuracion local y secretos
+.env
+.env.*
+!.env.example
+application-local.yml
+application.local.properties
+
+#Local data and third-party assets
+assets-local/
+data/local
+*.backup
+*.dump
+
+#Sistema operativo
+.DS_Store
+Thumbs.db
