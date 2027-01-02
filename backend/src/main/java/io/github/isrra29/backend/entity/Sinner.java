@@ -11,6 +11,7 @@ import jakarta.persistence.Table;
 public class Sinner {
     //Class Attributes
     @Id
+    @Column(name="id_sinner")
     private int idSinner;
     @Column(name="nombre_sinner", length=100, nullable=false, unique=true)
     private String nombreSinner;

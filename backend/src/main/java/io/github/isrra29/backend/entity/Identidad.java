@@ -16,6 +16,7 @@ import org.hibernate.type.SqlTypes;
 public class Identidad {
     //Class attributes
     @Id
+    @Column(name="id_identidad")
     private int idIdentidad;
     @ManyToOne(optional=false)
     @JoinColumn(name="idSinner", nullable=false)

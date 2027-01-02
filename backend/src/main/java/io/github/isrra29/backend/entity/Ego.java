@@ -7,7 +7,7 @@ import jakarta.persistence.Id;
 import jakarta.persistence.JoinColumn;
 import jakarta.persistence.ManyToOne;
 import jakarta.persistence.Table;
-import java.util.Date;
+import java.time.LocalDate;
 
 //Entity declaration
 @Entity
@@ -15,6 +15,7 @@ import java.util.Date;
 public class Ego {
     //Class Attributes
     @Id
+    @Column(name="id_ego")
     private int idEgo;
     @ManyToOne
     @JoinColumn(name="idSinner", nullable = false)
@@ -26,7 +27,7 @@ public class Ego {
     @Column(name="temporada")
     private String temporadaEgo;
     @Column(name="fecha_salida")
-    private Date fechaSalidaEgo;
+    private LocalDate fechaSalidaEgo;
     @Embedded
     private CostesEgo costesEgo;
     @Embedded
@@ -45,8 +46,7 @@ public class Ego {
 
     }
 
-
-    public Ego(int idEgo, Sinner sinner, String nombreEgo, String rangoEgo, String temporadaEgo, Date fechaSalidaEgo, CostesEgo costesEgo, ResistenciasEgo resistenciasEgo, String descripcionUsoEgo, String rutaImagenEgo, String rutaRetratoEgo, String rutaVideoEgo) {
+    public Ego(int idEgo, Sinner sinner, String nombreEgo, String rangoEgo, String temporadaEgo, LocalDate fechaSalidaEgo, CostesEgo costesEgo, ResistenciasEgo resistenciasEgo, String descripcionUsoEgo, String rutaImagenEgo, String rutaRetratoEgo, String rutaVideoEgo) {
         this.idEgo = idEgo;
         this.sinner = sinner;
         this.nombreEgo = nombreEgo;
@@ -102,11 +102,11 @@ public class Ego {
         this.temporadaEgo = temporadaEgo;
     }
 
-    public Date getFechaSalidaEgo() {
+    public LocalDate getFechaSalidaEgo() {
         return this.fechaSalidaEgo;
     }
 
-    public void setFechaSalidaEgo(Date fechaSalidaEgo) {
+    public void setFechaSalidaEgo(LocalDate fechaSalidaEgo) {
         this.fechaSalidaEgo = fechaSalidaEgo;
     }
 
